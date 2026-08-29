@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#09080d" />
+  <title>There’s Something Off About Him</title>
+  <meta name="description" content="A fictional yandere archetype quiz inspired by the Yandere Town taxonomy." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#" data-home>OFF//HIM</a>
+    <nav>
+      <button class="nav-btn" data-open-map>Type Map</button>
+      <button class="nav-btn" data-about>About</button>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="landing" class="screen active hero">
+      <div class="eyebrow">FICTIONAL CHARACTER ARCHETYPE TEST</div>
+      <h1>There’s Something<br><span>Off About Him.</span></h1>
+      <p class="lede">Build a fictional obsessive-love character one choice at a time. The test scores five broad archetypes, then surfaces the subtraits hiding underneath.</p>
+      <div class="warning-card">
+        <span class="warning-icon">!</span>
+        <p>This is a fiction-writing / character-trope quiz, not a mental-health assessment. Some questions reference jealousy, coercion, violence, death, and self-harm in non-graphic terms.</p>
+      </div>
+      <div class="hero-actions">
+        <button class="primary" id="startBtn">Begin assessment</button>
+        <button class="secondary" data-open-map>View taxonomy</button>
+      </div>
+      <div class="type-pills" aria-label="Possible results">
+        <span class="pill denpa">Denpa-Delusional</span>
+        <span class="pill possessive">Possessive</span>
+        <span class="pill shackling">Shackling</span>
+        <span class="pill intoxicated">Intoxicated</span>
+        <span class="pill lovehate">Love-Hate</span>
+      </div>
+    </section>
+
+    <section id="quiz" class="screen quiz-screen" aria-live="polite">
+      <div class="quiz-top">
+        <div>
+          <div class="eyebrow" id="questionCounter">QUESTION 01 / 25</div>
+          <h2 id="questionText"></h2>
+        </div>
+        <button class="quit-btn" id="quitBtn" title="Return to start">×</button>
+      </div>
+      <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+      <div class="answers" id="answers"></div>
+      <div class="quiz-footer">
+        <span>Choose the option that best fits the character.</span>
+        <button class="back-btn" id="backBtn">← Previous</button>
+      </div>
+    </section>
+
+    <section id="result" class="screen result-screen">
+      <div class="result-grid">
+        <div class="result-main">
+          <div class="eyebrow">ASSESSMENT COMPLETE</div>
+          <div class="result-code" id="resultCode">TYPE // 01</div>
+          <h2 id="resultTitle"></h2>
+          <p class="result-tagline" id="resultTagline"></p>
+          <div class="result-description" id="resultDescription"></div>
+
+          <div class="trait-section">
+            <h3>Notable traits</h3>
+            <div class="traits" id="traitList"></div>
+          </div>
+
+          <div class="stalker-alert" id="stalkerAlert" hidden>
+            <div class="alert-label">ESCALATION FLAG</div>
+            <strong>Stalker-type overlap detected.</strong>
+            <p>Your answers crossed several active-observation / intrusion / fixation thresholds. In the source taxonomy, “Stalker” is essentially an overlap state rather than one narrow subtype.</p>
+          </div>
+
+          <div class="result-actions">
+            <button class="primary" id="restartBtn">Retake quiz</button>
+            <button class="secondary" id="copyBtn">Copy result</button>
+          </div>
+        </div>
+
+        <aside class="score-panel">
+          <h3>Type profile</h3>
+          <div id="scoreBars"></div>
+          <div class="secondary-result" id="secondaryResult"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="mapDialog" class="modal">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">REFERENCE</div>
+        <h2>Yandere type map</h2>
+      </div>
+      <button class="modal-close" data-close-map>×</button>
+    </div>
+    <p class="modal-note">Your uploaded translated chart is included here as a visual reference. Pinch/zoom or open it in a new tab for the tiny labels.</p>
+    <a href="assets/type-map.png" target="_blank" rel="noopener"><img src="assets/type-map.png" alt="Yandere type mind map" /></a>
+  </dialog>
+
+  <dialog id="aboutDialog" class="modal about-modal">
+    <div class="modal-head">
+      <div>
+        <div class="eyebrow">ABOUT</div>
+        <h2>What this quiz is doing</h2>
+      </div>
+      <button class="modal-close" data-close-about>×</button>
+    </div>
+    <p>This fan-made quiz paraphrases concepts from the translated “Yandere Town: Yandere Types” taxonomy by Doropyan / Moonlight Osmanthus. It does not reproduce the source article verbatim and is meant for fictional character building and trope exploration.</p>
+    <p>The scoring is intentionally fuzzy: answers can add points to more than one family, and specific answers also add subtype flags. That makes hybrid results possible.</p>
+    <p><a href="https://doropyan.wordpress.com/2022/01/30/yandere-town-yandere-types/" target="_blank" rel="noopener">Read the source explanation ↗</a></p>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

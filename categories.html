@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Choose a dedicated Nexus Trivia category and enter your quiz zone.">
+  <title>Nexus Trivia | Choose a category</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="category-select-page">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Nexus Trivia title screen">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-copy"><strong>NEXUS</strong><small>TRIVIA SYSTEM</small></span>
+      </a>
+      <div class="topbar-status"><span class="status-dot"></span> SYSTEM ONLINE</div>
+    </header>
+    <main class="categories-main">
+      <a class="back-link category-back-link" href="index.html">← Back to title screen</a>
+      <section aria-labelledby="category-heading">
+        <div class="category-select-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> CHOOSE YOUR SUBJECT / 002</p>
+          <h1 id="category-heading">Choose a <span>subject.</span></h1>
+          <p class="category-intro">Each subject has its own question bank. Choose one to set the difficulty and begin.</p>
+        </div>
+        <div class="category-row" aria-label="Trivia categories">
+          <a class="category-tile" href="categories/general.html">
+            <span class="category-tile-index">01 / ZONE</span>
+            <span class="category-icon-area"><span class="category-icon" aria-hidden="true">✳</span></span>
+            <h2>General Knowledge</h2>
+            <p>Everyday facts, culture, and a little bit of everything.</p>
+            <span class="category-tile-footer"><span>09 QUESTIONS</span><span>ENTER ↗</span></span>
+          </a>
+          <a class="category-tile" href="categories/science.html">
+            <span class="category-tile-index">02 / ZONE</span>
+            <span class="category-icon-area"><span class="category-icon" aria-hidden="true">⚛</span></span>
+            <h2>Science</h2>
+            <p>Explore nature, experiments, and how the world works.</p>
+            <span class="category-tile-footer"><span>09 QUESTIONS</span><span>ENTER ↗</span></span>
+          </a>
+          <a class="category-tile" href="categories/geography.html">
+            <span class="category-tile-index">03 / ZONE</span>
+            <span class="category-icon-area"><span class="category-icon" aria-hidden="true">◎</span></span>
+            <h2>Geography</h2>
+            <p>Discover countries, maps, landmarks, and landscapes.</p>
+            <span class="category-tile-footer"><span>09 QUESTIONS</span><span>ENTER ↗</span></span>
+          </a>
+          <a class="category-tile" href="categories/history.html">
+            <span class="category-tile-index">04 / ZONE</span>
+            <span class="category-icon-area"><span class="category-icon" aria-hidden="true">⌛</span></span>
+            <h2>History</h2>
+            <p>Explore civilizations, events, and stories from the past.</p>
+            <span class="category-tile-footer"><span>09 QUESTIONS</span><span>ENTER ↗</span></span>
+          </a>
+          <a class="category-tile" href="categories/technology.html">
+            <span class="category-tile-index">05 / ZONE</span>
+            <span class="category-icon-area"><span class="category-icon" aria-hidden="true">⌘</span></span>
+            <h2>Technology</h2>
+            <p>Decode computing, digital systems, and innovation.</p>
+            <span class="category-tile-footer"><span>09 QUESTIONS</span><span>ENTER ↗</span></span>
+          </a>
+        </div>
+        <div class="category-scroll-note"><span class="scroll-indicator">↔</span> Scroll sideways to browse every subject</div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>© <span id="current-year">2026</span> NEXUS TRIVIA</span><span>BUILT FOR THE CURIOUS <span class="footer-star">✦</span></span></footer>
+  </div>
+  <script>document.getElementById('current-year').textContent = String(new Date().getFullYear());</script>
+</body>
+</html>
